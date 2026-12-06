@@ -17,6 +17,8 @@ Use Linux with Python 3.11 or later and the system library libseccomp. The publi
 
 Copy .env.example to .env and supply your own generator API credential. In configs/study_v2.json and configs/study_strict.json, set generator.base_url to an OpenAI-compatible API endpoint serving DeepSeek-V4.1-Flash. Access the Llama model through its [Hugging Face model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) and cache the revision pinned in the configuration. Set solver.local_files_only to false if you want Transformers to download model files at startup.
 
+The release includes the original shared starting prompt and its checksum. The runner verifies and loads this prompt locally before an experiment begins.
+
 ## Data
 
 Obtain the four categories from [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/). The expected inputs are data/{books,movies,electronics,kitchen}/{opt,val,test}.jsonl. Each JSON line includes id, domain, split, text, label, rating and group_id. The supported label strings are negative, neutral, and positive. Ratings 1–2, 3, and 4–5 map to these labels, respectively.

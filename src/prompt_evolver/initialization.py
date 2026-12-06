@@ -24,8 +24,15 @@ class GeneralPromptStore:
     def load(self):
         try:
             text = self.path.read_text()
-            manifest = read_json(self.root/'manifest.json')
             validate_initial_general(text)
+            provenance = self.root/'manifest.json'
+            release = self.root/'release.json'
+            if not provenance.exists() and release.is_file():
+                manifest = read_json(release)
+                if manifest['protocol'] != PROTOCOL or manifest['prompt_sha256'] != digest(text.encode()):
+                    raise ValueError('Packaged shared prompt identity mismatch')
+                return text,manifest
+            manifest = read_json(provenance)
             config = read_json(self.root/'generation_config.json')
             response = read_json(self.root/'api/init_general/response.json')
             request = read_json(self.root/'api/init_general/request.json')
@@ -58,7 +65,7 @@ class GeneralPromptStore:
                 fcntl.flock(lock,fcntl.LOCK_EX | fcntl.LOCK_NB)
             except BlockingIOError:
                 raise RuntimeError('Project General Prompt initialization is already in progress') from None
-            if self.path.exists() and (self.root/'manifest.json').exists():
+            if self.path.exists() and any((self.root/name).is_file() for name in ('manifest.json', 'release.json')):
                 return self.load()
             response_path = self.root/'api/init_general/response.json'
             if response_path.exists():

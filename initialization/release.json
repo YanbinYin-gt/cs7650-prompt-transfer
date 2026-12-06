@@ -1,0 +1,11 @@
+{
+  "protocol": "shared-general-v1",
+  "source": "Packaged copy of the shared initial prompt used in the experiments",
+  "prompt_sha256": "ad82e923101553c418323693f2176ca2782f1a11db569a3b2c5dd0b8bd648960",
+  "model": "DeepSeek-V4.1-Flash",
+  "usage": {
+    "prompt_tokens": 196,
+    "completion_tokens": 301,
+    "total_tokens": 497
+  }
+}
