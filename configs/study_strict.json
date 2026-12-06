@@ -1,0 +1,38 @@
+{
+  "data_dir": "data",
+  "run_dir": "runs/study_20261111_strict",
+  "seed": 0,
+  "iterations": 5,
+  "held_out": "books",
+  "acceptance_min_delta": 0.0,
+  "max_validation_queries": 6,
+  "reflection_tool_rounds": 4,
+  "solver_workers": 8,
+  "generator": {
+    "base_url": "https://your-provider.example/v1",
+    "model": "DeepSeek-V4.1-Flash",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "temperature": 0.3,
+    "max_tokens": 12000,
+    "timeout": 240,
+    "retries": 3,
+    "input_price_per_million": null,
+    "output_price_per_million": null
+  },
+  "solver": {
+    "backend": "transformers",
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "batch_size": 16,
+    "max_tokens": 8,
+    "local_files_only": true,
+    "input_price_per_million": null,
+    "output_price_per_million": null
+  },
+  "reflection_schema": 2,
+  "validation_protocol": "host_selection_only_v1",
+  "target_opt_examples": 3,
+  "test_gate": "runs/study_20261111_strict/all_prompts_frozen.json"
+}

@@ -1,0 +1,246 @@
+{
+  "seed": 0,
+  "sizes": {
+    "opt": 210,
+    "val": 99,
+    "test": 600
+  },
+  "requested_test": 600,
+  "source": "amazon2023",
+  "scheme": "3class",
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "label_rule": {
+    "negative": [
+      1,
+      2
+    ],
+    "positive": [
+      4,
+      5
+    ],
+    "neutral": [
+      3
+    ]
+  },
+  "allowed_ratings": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "min_words": 5,
+  "max_words": 500,
+  "dedup": "normalised-text sha1, global across domains, first occurrence kept",
+  "grouping": "ASIN when available, else text-hash surrogate",
+  "raw_counts": {
+    "books": 40000,
+    "movies": 40000,
+    "electronics": 40000,
+    "kitchen": 40000
+  },
+  "drop_reasons": {
+    "kept": 137761,
+    "too_short": 19189,
+    "too_long": 2151,
+    "duplicate_text": 899
+  },
+  "domains": {
+    "books": {
+      "cleaned": 34714,
+      "unused": 33805,
+      "splits": {
+        "opt": {
+          "n": 210,
+          "positive": 70,
+          "neutral": 70,
+          "negative": 70,
+          "rating_hist": {
+            "1": 33,
+            "2": 37,
+            "3": 70,
+            "4": 23,
+            "5": 47
+          },
+          "mean_words": 102.5
+        },
+        "val": {
+          "n": 99,
+          "positive": 33,
+          "neutral": 33,
+          "negative": 33,
+          "rating_hist": {
+            "1": 12,
+            "2": 21,
+            "3": 33,
+            "4": 5,
+            "5": 28
+          },
+          "mean_words": 82.8
+        },
+        "test": {
+          "n": 600,
+          "positive": 200,
+          "neutral": 200,
+          "negative": 200,
+          "rating_hist": {
+            "1": 90,
+            "2": 110,
+            "3": 200,
+            "4": 56,
+            "5": 144
+          },
+          "mean_words": 98.5
+        }
+      }
+    },
+    "movies": {
+      "cleaned": 31497,
+      "unused": 30588,
+      "splits": {
+        "opt": {
+          "n": 210,
+          "positive": 70,
+          "neutral": 70,
+          "negative": 70,
+          "rating_hist": {
+            "1": 41,
+            "2": 29,
+            "3": 70,
+            "4": 20,
+            "5": 50
+          },
+          "mean_words": 69.2
+        },
+        "val": {
+          "n": 99,
+          "positive": 33,
+          "neutral": 33,
+          "negative": 33,
+          "rating_hist": {
+            "1": 17,
+            "2": 16,
+            "3": 33,
+            "4": 6,
+            "5": 27
+          },
+          "mean_words": 51.2
+        },
+        "test": {
+          "n": 600,
+          "positive": 200,
+          "neutral": 200,
+          "negative": 200,
+          "rating_hist": {
+            "1": 127,
+            "2": 73,
+            "3": 200,
+            "4": 46,
+            "5": 154
+          },
+          "mean_words": 60.1
+        }
+      }
+    },
+    "electronics": {
+      "cleaned": 35363,
+      "unused": 34454,
+      "splits": {
+        "opt": {
+          "n": 210,
+          "positive": 70,
+          "neutral": 70,
+          "negative": 70,
+          "rating_hist": {
+            "1": 48,
+            "2": 22,
+            "3": 70,
+            "4": 12,
+            "5": 58
+          },
+          "mean_words": 66.2
+        },
+        "val": {
+          "n": 99,
+          "positive": 33,
+          "neutral": 33,
+          "negative": 33,
+          "rating_hist": {
+            "1": 25,
+            "2": 8,
+            "3": 33,
+            "4": 8,
+            "5": 25
+          },
+          "mean_words": 69.0
+        },
+        "test": {
+          "n": 600,
+          "positive": 200,
+          "neutral": 200,
+          "negative": 200,
+          "rating_hist": {
+            "1": 137,
+            "2": 63,
+            "3": 200,
+            "4": 38,
+            "5": 162
+          },
+          "mean_words": 64.4
+        }
+      }
+    },
+    "kitchen": {
+      "cleaned": 36187,
+      "unused": 35278,
+      "splits": {
+        "opt": {
+          "n": 210,
+          "positive": 70,
+          "neutral": 70,
+          "negative": 70,
+          "rating_hist": {
+            "1": 38,
+            "2": 32,
+            "3": 70,
+            "4": 15,
+            "5": 55
+          },
+          "mean_words": 63.4
+        },
+        "val": {
+          "n": 99,
+          "positive": 33,
+          "neutral": 33,
+          "negative": 33,
+          "rating_hist": {
+            "1": 18,
+            "2": 15,
+            "3": 33,
+            "4": 9,
+            "5": 24
+          },
+          "mean_words": 66.5
+        },
+        "test": {
+          "n": 600,
+          "positive": 200,
+          "neutral": 200,
+          "negative": 200,
+          "rating_hist": {
+            "1": 103,
+            "2": 97,
+            "3": 200,
+            "4": 39,
+            "5": 161
+          },
+          "mean_words": 58.5
+        }
+      }
+    }
+  }
+}

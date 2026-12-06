@@ -1,0 +1,16 @@
+method,held_out_domain,correct,test_samples,accuracy_pct
+EvoPrompt-GA,Books,446,600,74.3333
+EvoPrompt-GA,Movies,428,600,71.3333
+EvoPrompt-GA,Electronics,398,600,66.3333
+EvoPrompt-GA,Kitchen,369,600,61.5000
+EvoPrompt-GA,Macro Average,1641,2400,68.3750
+GEPA-opt-Pareto,Books,421,600,70.1667
+GEPA-opt-Pareto,Movies,406,600,67.6667
+GEPA-opt-Pareto,Electronics,368,600,61.3333
+GEPA-opt-Pareto,Kitchen,378,600,63.0000
+GEPA-opt-Pareto,Macro Average,1573,2400,65.5417
+PromptBreeder,Books,414,600,69.0000
+PromptBreeder,Movies,422,600,70.3333
+PromptBreeder,Electronics,365,600,60.8333
+PromptBreeder,Kitchen,411,600,68.5000
+PromptBreeder,Macro Average,1612,2400,67.1667

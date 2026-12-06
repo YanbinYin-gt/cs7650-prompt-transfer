@@ -1,0 +1,5 @@
+method,source_optimization_predictions,source_validation_predictions,generator_tokens
+EvoPrompt-GA,15120,7128,27183
+GEPA-opt-Pareto,15120,7224,175199
+PromptBreeder,15120,7128,31814
+Skill-memory agent (round 10),27720,13068,11234520
